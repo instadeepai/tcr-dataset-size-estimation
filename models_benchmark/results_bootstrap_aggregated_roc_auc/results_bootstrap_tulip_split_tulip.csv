@@ -1,0 +1,2 @@
+dist,tcr_bin,rocauc,obs_cnt,pep_cnt,rocauc_ci_low,rocauc_ci_high
+-1,0,0.5006416846595039,7100.0,1210.0,0.4892231470080373,0.5115210515361764

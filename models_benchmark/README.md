@@ -45,13 +45,12 @@ To set up the environment for the Random Forest and XGBoost models, use the prov
 - Performs a nested bootstrap to obtain the ROC-AUC confidence intervals of each model as a function of the peptide edit distance to the train set.
 - To run this notebook for each model benchmarked, change the variable `model` at the beginning of the notebook.
 
-### 3. ROC-AUC/PR-AUC barplots (`plot_fig2a_2b.ipynb`)
-- Draws the barplot for Figure 2a 2b in the paper.
-- Represents the ROC-AUC and PR-AUC per model.
+### 3. ROC-AUC/PR-AUC barplots and ROC-AUC per peptide edit distance (`plot_fig2.ipynb`)
+- Draws the barplot for Figure 2a 2b in the paper and the ROC-AUC stratified per peptide edit distance to the train set.
 
-### 4. ROC-AUC per peptide edit distance (`plot_fig2c.ipynb`)
-- Represents the ROC-AUC as a function of the peptide edit distance to the train set for each model using the confidence intervals obtained in Notebook N2.
-- Corresponds to Figure 2c in the paper.
+### 4. ROC-AUC per peptide edit distance (`plot_2D_histograms.ipynb`)
+- Represents the ROC-AUC as a function of the count of TCR and the peptide edit distance to the train set for each model using the confidence intervals obtained in Notebook N2.
+- Corresponds to Supplementary Fig. 3,4 and 5 in the paper.
 
 ## Usage
 
@@ -87,10 +86,13 @@ To use the code and notebooks, follow these steps (you may skip to steps 4-5 usi
     patch -p1 <atm_tcr.patch
     ```
       Follow the instructions provided in the ATM-TCR README file to run it.  Input and output dataframes need to be reformatted appropriately.
+    - **TCR-H**  
+  Clone [TCR-H GitHub repository](https://github.com/rajitha-tatikonda/TCR-H/).  
+  Instructions to run the TCR-H model are provided in the TCR-H README file. Input and output dataframes need to be reformatted appropriately.
 
-4. Open the notebook `bootstrap.ipynb`, set the `model` variable to the desired model, and run the notebook to perform the nested bootstrap analysis.
-5. Open the notebook `plot_fig2a_2b.ipynb` to generate the barplot for the benchmark results.
-6. Open the notebook `plot_fig2c.ipynb` to visualize the ROC-AUC as a function of the peptide edit distance to the train set for each model.
+4. Open the notebook `bootstrap.ipynb` and run the notebook to perform the nested bootstrap analysis.
+5. Open the notebook `plot_fig2.ipynb` to generate the Figure 2 of the paper.
+6. Open the notebook `plot_2D_histograms.ipynb` to generate 2D histograms of ROC-AUC as a function of TCR count and test peptide edit distance to the train set.
 
 
 ## References
@@ -114,11 +116,23 @@ To use the code and notebooks, follow these steps (you may skip to steps 4-5 usi
   publisher={Frontiers}
 }
 ```
+```
+@article{TCR-H,
+  title={TCR-H: explainable machine learning prediction of T-cell receptor epitope binding on unseen datasets},
+  author={Demerdash, Omar NA and Smith, Jeremy C and others},
+  journal={Frontiers in Immunology},
+  volume={15},
+  pages={1426173},
+  year={2024},
+  publisher={Frontiers}
+}
+```
+
 ## License
 - The code is distributed under the GPL v3 license, accessible [here](LICENSE)  
 - ATM-TCR is distributed under CC-BY-4.0 license, accessible [here](https://github.com/Lee-CBG/ATM-TCR?tab=CC-BY-4.0-1-ov-file).  
 - TULIP is distributed under GPL-3.0 license, accessible [here](https://github.com/barthelemymp/TULIP-TCR?tab=GPL-3.0-1-ov-file).  
-- Scikit-learn is distributed under BSD-3-Clause 3.0 license, accessible [here](https://github.com/scikit-learn/scikit-learn?tab=BSD-3-Clause-1-ov-file).  
+- Scikit-learn is distributed under BSD-3-Clause 3.0 license, accessible [here](https://github.com/scikit-learn/scikit-learn?tab=BSD-3-Clause-1-ov-file).
 
 ## Citation
 Please refer to the following:
