@@ -1,6 +1,6 @@
 # Assessing Data Size Requirements For Training Generalizable Sequence-based TCR Specificity Models Via Pan-allelic MHC-I Non-self Ligandome Evaluation
 
-This repository contains the companion code for the paper [Assessing Data Size Requirements For Training Generalizable Sequence-based TCR Specificity Models Via Pan-allelic MHC-I Non-self Ligandome Evaluation](https://doi.org/10.21203/rs.3.rs-6446591/v1) by Delaunay A., McGibbon M et al.
+This repository contains the companion code for the paper [Assessing data size requirements for training generalizable sequence-based TCR specificity models via pan-allelic MHC-I point-mutation ligandome evaluation](https://doi.org/10.21203/rs.3.rs-6446591/v1](https://www.nature.com/articles/s41598-025-26454-7) by Delaunay A., McGibbon M et al.
 
 # Usage
 
